@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.ai_a2/
+
+# Conda
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Run outputs & visualizations
+outputs/
+**/outputs/
+*.gif
+*.mp4
+
+# Local debug / scratch
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.idea/
+*.swp
+*.swo
+.vscode/
+# Keep project Cursor rules; ignore other local Cursor state
+.cursor/*
+!.cursor/rules/
+!.cursor/rules/**
+
+# Secrets / local env
+.env
+.env.*
+*.pem
+
+# Submission zip (sources stay tracked)
+submission.zip
+
+# OS / misc
+*.stackdump
+
+# LLM
+llm.md
+.cursor/
+.cursor/**  
