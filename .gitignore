@@ -69,3 +69,4 @@ submission.zip
 llm.md
 .cursor/
 .cursor/**  
+.devlibs/
