@@ -56,17 +56,11 @@ class Agent:
         self.Rp = self.rewards["pirate"]
 
         # --- objective actually used for planning ---------------------------
-        # run.py scores a trajectory as sum_t df^(L-t) r_t.  The fort and
-        # capture payoffs, which arrive last, carry weight 1.  A step penalty
-        # paid while the ship is still waiting out a pirate gate is multiplied
-        # by about df^(steps remaining), which is near 0.4 on the layouts that
-        # matter.  Charging the file's full step cost therefore makes the
-        # planner cut that wait short and walk into the gate.  Value iteration
-        # is unchanged; only the relative cost is retuned, and only when the
-        # step reward is a penalty (otherwise the problem is not a shortest
-        # path and we keep the file's discount as well).
-        if self.Rs < 0:
-            self.Rs *= 0.4
+        # run.py scores a trajectory as sum_t df^(L-t) r_t, so the fort and
+        # capture payoffs, which arrive last, carry weight 1 however late they
+        # come.  With a step penalty the problem is a stochastic shortest path,
+        # and planning with a discount closer to 1 values reaching the fort
+        # safely over reaching it early (see _planning_discount).
         self.gamma = _planning_discount(self.df, self.Rs)
 
         # --- cells ----------------------------------------------------------

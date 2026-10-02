@@ -78,6 +78,10 @@ class Agent:
         self.replay_min = 30000
         self.buffer_cap = 8_000_000
         self.final_replay_frac = 0.15
+        # Below this budget (seconds) the 4-level memory leaves too few samples
+        # per state, and a 2-level memory learns a safer policy.
+        self.small_budget = 20.0
+        self.small_age_levels = 2
 
         self._setup_encoding()
         self._alloc_tables()
@@ -275,6 +279,11 @@ class Agent:
         margin = min(max(0.6, 0.04 * budget), 0.3 * budget)
         deadline = t0 + max(0.1, budget - margin)
         try:
+            if (self.steps_done == 0 and budget < self.small_budget
+                    and self.age_levels > self.small_age_levels):
+                self.age_levels = self.small_age_levels
+                self._setup_encoding()
+                self._alloc_tables()
             self._train(t0, deadline)
         except BaseException as exc:      # includes run.py's TimeoutException
             self._err = exc
