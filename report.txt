@@ -39,14 +39,18 @@ treasure cell under mask m, the backup reads the *already converged* value
 function of mask m without that bit, plus Rt. Each level is then an
 independent, exactly converging sub-problem instead of one big coupled system.
 
-Planning discount. run.py accumulates rewards as rewards = r + df*rewards,
+Planning objective. run.py accumulates rewards as rewards = r + df*rewards,
 which evaluates sum_t df^(L-t) r_t: the reward received *last* carries weight
 1 and earlier rewards are damped. The measured objective therefore rewards
-reaching the fort at all far more than reaching it early. Because Rs < 0, the
-problem is a well-posed stochastic shortest path problem, so planning with a
-discount closer to 1 than df is both legitimate and a much better match to
-what is measured. The agent uses gamma = max(df, 0.999); measured on test 2
-this is worth about +0.37 over planning with df.
+reaching the fort at all far more than reaching it early, and it charges a
+step penalty paid at a pirate gate only about df^(steps remaining) of its face
+value. Because Rs < 0, the problem is a well-posed stochastic shortest path
+problem. The agent plans with gamma = max(df, 0.999) and, when the step reward
+is negative, with 0.4 times that step cost, so the gate-wait is not priced as
+if it were paid at the end of the episode. Both changes stay inside value
+iteration. gamma = 0.999 instead of df is worth about +0.37 on test 2; the
+step-cost factor cuts captures further (about 7% to 4% on test 2) at the same
+treasure rate.
 
 Anytime value iteration. learn_policy reserves a safety margin
 min(max(0.75, 0.06 T), 0.35 T) and then runs sweeps until either convergence

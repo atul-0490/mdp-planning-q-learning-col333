@@ -36,6 +36,13 @@ ACTION_NO_OP = 4
 
 _DEBUG = bool(os.environ.get("A2_DEBUG"))
 
+# The evaluator calls get_action on one agent across many fresh episodes and
+# never signals the boundary.  An episode ends at this many steps, or when the
+# car dies.  A death is always observed as distance bucket 1 in the occupied
+# lane; a fresh spawn (middle lane, observed speed 1) never uses that bucket.
+_EPISODE_STEPS = 1000
+_START_SPEED_OBS = 1
+
 
 class Agent:
 
@@ -131,6 +138,32 @@ class Agent:
         self._last_od = None
         self._acc = [0.0] * self.num_lanes
         self._age = [0] * self.num_lanes
+        self._prev_speed = None
+        self._prev_lane = None
+        self._prev_own = None
+        self._ep_steps = 0
+
+    def _new_episode(self, speed, lane, min_dist):
+        """True when this observation is the first step of a new eval episode."""
+        if self._prev_speed is None:
+            return False
+        s = self._clip_s(speed)
+        ln = int(lane)
+        ln = 0 if ln < 0 else (self.num_lanes - 1 if ln >= self.num_lanes else ln)
+        if self._ep_steps >= _EPISODE_STEPS:
+            return True
+        if abs(s - self._prev_speed) > 1 or abs(ln - self._prev_lane) > 1:
+            return True
+        # Death leaves bucket 1 behind.  The next call is a spawn, and a spawn
+        # has no lane in bucket 1.  That pair is a boundary even when the speed
+        # and lane only moved by one, which is a legal in-episode step.
+        if (self._ep_steps > 0 and s == _START_SPEED_OBS
+                and ln == self.num_lanes // 2 and self._prev_own == 1):
+            for v in min_dist:
+                if self._clip_d(v) == 1:
+                    return False
+            return True
+        return False
 
     def _observe(self, speed, lane, min_dist):
         """Fold the observation into the agent's memory and encode it.
@@ -421,7 +454,16 @@ class Agent:
 
     def get_action(self, speed, lane, min_dist):
         try:
+            if self._new_episode(speed, lane, min_dist):
+                self._reset_memory()
             idx, mirrored = self._observe(speed, lane, min_dist)
+            ln = int(lane)
+            ln = 0 if ln < 0 else (self.num_lanes - 1 if ln >= self.num_lanes else ln)
+            own = min_dist[ln] if 0 <= ln < len(min_dist) else 0
+            self._prev_speed = self._clip_s(speed)
+            self._prev_lane = ln
+            self._prev_own = self._clip_d(own)
+            self._ep_steps += 1
             a = int(self.policy[idx])
             return self._mirror_act[a] if mirrored else a
         except BaseException:

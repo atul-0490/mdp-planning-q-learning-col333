@@ -23,7 +23,7 @@ from env import TreasureHunt  # noqa: E402
 DELTA = ((1, 0), (-1, 0), (0, -1), (0, 1))
 
 
-def brute_force(layout, prob, gamma, iters=40000, tol=1e-13):
+def brute_force(layout, prob, gamma, iters=40000, tol=1e-13, rs=None):
     """Independent, deliberately naive model + value iteration."""
     e = TreasureHunt(layout, prob)
     N = e.N
@@ -37,6 +37,8 @@ def brute_force(layout, prob, gamma, iters=40000, tol=1e-13):
     other = (1 - ps) / 3.0
     Rs, Rt, Rf, Rp = (e.rewards["step"], e.rewards["treasure"],
                       e.rewards["fort"], e.rewards["pirate"])
+    if rs is not None:
+        Rs = rs
 
     cells = [(i, j) for i in range(N) for j in range(N) if (i, j) not in land]
     cid = {c: k for k, c in enumerate(cells)}
@@ -107,7 +109,7 @@ def compare(test="3", gamma=0.99):
     agent_mod._planning_discount = lambda df, rs: gamma
     ag = agent_mod.Agent(layout, prob)
     ag.learn_policy(60)
-    e, Vb, cells, cid, A, idx = brute_force(layout, prob, gamma)
+    e, Vb, cells, cid, A, idx = brute_force(layout, prob, gamma, rs=ag.Rs)
 
     worst = 0.0
     mism = 0
