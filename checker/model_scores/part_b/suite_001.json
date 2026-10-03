@@ -1,0 +1,4016 @@
+{
+  "version": 1,
+  "part": "b",
+  "suite": "suite_001",
+  "seed": 20260929,
+  "count": 500,
+  "settings": {
+    "train_seconds": 0.2,
+    "eval_runs": 5,
+    "tolerance": 1e-05
+  },
+  "cases": [
+    {
+      "id": "suite_001-0000",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20260929,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0001",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20261938,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0002",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20262947,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0003",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20263956,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0004",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20264965,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0005",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20265974,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0006",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20266983,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0007",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20267992,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0008",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20269001,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0009",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20270010,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0010",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20271019,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0011",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20272028,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0012",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20273037,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0013",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20274046,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0014",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20275055,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0015",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20276064,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0016",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20277073,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0017",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20278082,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0018",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20279091,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0019",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20280100,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0020",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20281109,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0021",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20282118,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0022",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20283127,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0023",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20284136,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0024",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20285145,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0025",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20286154,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0026",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20287163,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0027",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20288172,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0028",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20289181,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0029",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20290190,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0030",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20291199,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0031",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20292208,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0032",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20293217,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0033",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20294226,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0034",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20295235,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0035",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20296244,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0036",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20297253,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0037",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20298262,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0038",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20299271,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0039",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20300280,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0040",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20301289,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0041",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20302298,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0042",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20303307,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0043",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20304316,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0044",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20305325,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0045",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20306334,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0046",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20307343,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0047",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20308352,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0048",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20309361,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0049",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20310370,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0050",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20311379,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0051",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20312388,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0052",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20313397,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0053",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20314406,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0054",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20315415,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0055",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20316424,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0056",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20317433,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0057",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20318442,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0058",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20319451,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0059",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20320460,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0060",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20321469,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0061",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20322478,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0062",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20323487,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0063",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20324496,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0064",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20325505,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0065",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20326514,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0066",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20327523,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0067",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20328532,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0068",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20329541,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0069",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20330550,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0070",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20331559,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0071",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20332568,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0072",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20333577,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0073",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20334586,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0074",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20335595,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0075",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20336604,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0076",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20337613,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0077",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20338622,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0078",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20339631,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0079",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20340640,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0080",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20341649,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0081",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20342658,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0082",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20343667,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0083",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20344676,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0084",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20345685,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0085",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20346694,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0086",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20347703,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0087",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20348712,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0088",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20349721,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0089",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20350730,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0090",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20351739,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0091",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20352748,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0092",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20353757,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0093",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20354766,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0094",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20355775,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0095",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20356784,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0096",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20357793,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0097",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20358802,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0098",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20359811,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0099",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20360820,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0100",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20361829,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0101",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20362838,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0102",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20363847,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0103",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20364856,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0104",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20365865,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0105",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20366874,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0106",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20367883,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0107",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20368892,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0108",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20369901,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0109",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20370910,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0110",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20371919,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0111",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20372928,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0112",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20373937,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0113",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20374946,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0114",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20375955,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0115",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20376964,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0116",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20377973,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0117",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20378982,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0118",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20379991,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0119",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20381000,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0120",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20382009,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0121",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20383018,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0122",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20384027,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0123",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20385036,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0124",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20386045,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0125",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20387054,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0126",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20388063,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0127",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20389072,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0128",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20390081,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0129",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20391090,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0130",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20392099,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0131",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20393108,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0132",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20394117,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0133",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20395126,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0134",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20396135,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0135",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20397144,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0136",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20398153,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0137",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20399162,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0138",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20400171,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0139",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20401180,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0140",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20402189,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0141",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20403198,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0142",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20404207,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0143",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20405216,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0144",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20406225,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0145",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20407234,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0146",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20408243,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0147",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20409252,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0148",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20410261,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0149",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20411270,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0150",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20412279,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0151",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20413288,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0152",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20414297,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0153",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20415306,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0154",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20416315,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0155",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20417324,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0156",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20418333,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0157",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20419342,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0158",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20420351,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0159",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20421360,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0160",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20422369,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0161",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20423378,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0162",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20424387,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0163",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20425396,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0164",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20426405,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0165",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20427414,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0166",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20428423,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0167",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20429432,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0168",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20430441,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0169",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20431450,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0170",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20432459,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0171",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20433468,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0172",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20434477,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0173",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20435486,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0174",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20436495,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0175",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20437504,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0176",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20438513,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0177",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20439522,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0178",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20440531,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0179",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20441540,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0180",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20442549,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0181",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20443558,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0182",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20444567,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0183",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20445576,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0184",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20446585,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0185",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20447594,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0186",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20448603,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0187",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20449612,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0188",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20450621,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0189",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20451630,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0190",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20452639,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0191",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20453648,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0192",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20454657,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0193",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20455666,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0194",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20456675,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0195",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20457684,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0196",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20458693,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0197",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20459702,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0198",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20460711,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0199",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20461720,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0200",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20462729,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0201",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20463738,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0202",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20464747,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0203",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20465756,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0204",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20466765,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0205",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20467774,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0206",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20468783,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0207",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20469792,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0208",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20470801,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0209",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20471810,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0210",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20472819,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0211",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20473828,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0212",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20474837,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0213",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20475846,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0214",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20476855,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0215",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20477864,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0216",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20478873,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0217",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20479882,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0218",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20480891,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0219",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20481900,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0220",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20482909,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0221",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20483918,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0222",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20484927,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0223",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20485936,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0224",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20486945,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0225",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20487954,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0226",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20488963,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0227",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20489972,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0228",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20490981,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0229",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20491990,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0230",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20492999,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0231",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20494008,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0232",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20495017,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0233",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20496026,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0234",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20497035,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0235",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20498044,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0236",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20499053,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0237",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20500062,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0238",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20501071,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0239",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20502080,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0240",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20503089,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0241",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20504098,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0242",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20505107,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0243",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20506116,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0244",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20507125,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0245",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20508134,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0246",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20509143,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0247",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20510152,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0248",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20511161,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0249",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20512170,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0250",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20513179,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0251",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20514188,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0252",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20515197,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0253",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20516206,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0254",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20517215,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0255",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20518224,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0256",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20519233,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0257",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20520242,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0258",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20521251,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0259",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20522260,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0260",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20523269,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0261",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20524278,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0262",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20525287,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0263",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20526296,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0264",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20527305,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0265",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20528314,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0266",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20529323,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0267",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20530332,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0268",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20531341,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0269",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20532350,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0270",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20533359,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0271",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20534368,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0272",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20535377,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0273",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20536386,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0274",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20537395,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0275",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20538404,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0276",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20539413,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0277",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20540422,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0278",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20541431,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0279",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20542440,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0280",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20543449,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0281",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20544458,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0282",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20545467,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0283",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20546476,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0284",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20547485,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0285",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20548494,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0286",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20549503,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0287",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20550512,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0288",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20551521,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0289",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20552530,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0290",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20553539,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0291",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20554548,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0292",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20555557,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0293",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20556566,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0294",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20557575,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0295",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20558584,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0296",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20559593,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0297",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20560602,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0298",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20561611,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0299",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20562620,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0300",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20563629,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0301",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20564638,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0302",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20565647,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0303",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20566656,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0304",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20567665,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0305",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20568674,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0306",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20569683,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0307",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20570692,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0308",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20571701,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0309",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20572710,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0310",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20573719,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0311",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20574728,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0312",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20575737,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0313",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20576746,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0314",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20577755,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0315",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20578764,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0316",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20579773,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0317",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20580782,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0318",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20581791,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0319",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20582800,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0320",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20583809,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0321",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20584818,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0322",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20585827,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0323",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20586836,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0324",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20587845,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0325",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20588854,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0326",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20589863,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0327",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20590872,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0328",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20591881,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0329",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20592890,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0330",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20593899,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0331",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20594908,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0332",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20595917,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0333",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20596926,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0334",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20597935,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0335",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20598944,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0336",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20599953,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0337",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20600962,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0338",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20601971,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0339",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20602980,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0340",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20603989,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0341",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20604998,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0342",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20606007,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0343",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20607016,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0344",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20608025,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0345",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20609034,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0346",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20610043,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0347",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20611052,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0348",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20612061,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0349",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20613070,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0350",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20614079,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0351",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20615088,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0352",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20616097,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0353",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20617106,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0354",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20618115,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0355",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20619124,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0356",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20620133,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0357",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20621142,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0358",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20622151,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0359",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20623160,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0360",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20624169,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0361",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20625178,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0362",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20626187,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0363",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20627196,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0364",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20628205,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0365",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20629214,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0366",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20630223,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0367",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20631232,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0368",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20632241,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0369",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20633250,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0370",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20634259,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0371",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20635268,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0372",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20636277,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0373",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20637286,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0374",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20638295,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0375",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20639304,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0376",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20640313,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0377",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20641322,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0378",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20642331,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0379",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20643340,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0380",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20644349,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0381",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20645358,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0382",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20646367,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0383",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20647376,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0384",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20648385,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0385",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20649394,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0386",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20650403,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0387",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20651412,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0388",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20652421,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0389",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20653430,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0390",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20654439,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0391",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20655448,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0392",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20656457,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0393",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20657466,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0394",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20658475,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0395",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20659484,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0396",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20660493,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0397",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20661502,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0398",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20662511,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0399",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20663520,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0400",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20664529,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0401",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20665538,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0402",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20666547,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0403",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20667556,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0404",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20668565,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0405",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20669574,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0406",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20670583,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0407",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20671592,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0408",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20672601,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0409",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20673610,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0410",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20674619,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0411",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20675628,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0412",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20676637,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0413",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20677646,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0414",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20678655,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0415",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20679664,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0416",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20680673,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0417",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20681682,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0418",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20682691,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0419",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20683700,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0420",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20684709,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0421",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20685718,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0422",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20686727,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0423",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20687736,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0424",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20688745,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0425",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20689754,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0426",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20690763,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0427",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20691772,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0428",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20692781,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0429",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20693790,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0430",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20694799,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0431",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20695808,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0432",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20696817,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0433",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20697826,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0434",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20698835,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0435",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20699844,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0436",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20700853,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0437",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20701862,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0438",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20702871,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0439",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20703880,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0440",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20704889,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0441",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20705898,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0442",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20706907,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0443",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20707916,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0444",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20708925,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0445",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20709934,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0446",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20710943,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0447",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20711952,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0448",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20712961,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0449",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20713970,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0450",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20714979,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0451",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20715988,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0452",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20716997,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0453",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20718006,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0454",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20719015,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0455",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20720024,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0456",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20721033,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0457",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20722042,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0458",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20723051,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0459",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20724060,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0460",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20725069,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0461",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20726078,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0462",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20727087,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0463",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20728096,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0464",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20729105,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0465",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20730114,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0466",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20731123,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0467",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20732132,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0468",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20733141,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0469",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20734150,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0470",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20735159,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0471",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20736168,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0472",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20737177,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0473",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20738186,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0474",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20739195,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0475",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20740204,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0476",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20741213,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0477",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20742222,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0478",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20743231,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0479",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20744240,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0480",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20745249,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0481",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20746258,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0482",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20747267,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0483",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20748276,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0484",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20749285,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0485",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20750294,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0486",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20751303,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0487",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20752312,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0488",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20753321,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0489",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20754330,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0490",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20755339,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0491",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20756348,
+      "discount_factor": 0.95
+    },
+    {
+      "id": "suite_001-0492",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20757357,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0493",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20758366,
+      "discount_factor": 0.99
+    },
+    {
+      "id": "suite_001-0494",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20759375,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0495",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20760384,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0496",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20761393,
+      "discount_factor": 0.5
+    },
+    {
+      "id": "suite_001-0497",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20762402,
+      "discount_factor": 0.999
+    },
+    {
+      "id": "suite_001-0498",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20763411,
+      "discount_factor": 0.8
+    },
+    {
+      "id": "suite_001-0499",
+      "suite": "suite_001",
+      "part": "b",
+      "seed": 20764420,
+      "discount_factor": 0.999
+    }
+  ],
+  "scores": [
+    1.4158390327198698,
+    0.5267484184701988,
+    0.5091667731631364,
+    0.5249221570309278,
+    1.4437938939579382,
+    0.15925750836892985,
+    9.846001485063763,
+    0.5200710768064998,
+    0.19049702979985106,
+    6.192584603683967,
+    5.955418749839502,
+    0.16312383443051953,
+    0.5103569943312862,
+    0.12843630921320645,
+    0.5236661810402617,
+    0.4873888790591686,
+    21.776300490676963,
+    21.168580332663975,
+    1.8870017736286389,
+    5.613930743160346,
+    1.898992878917762,
+    1.9203972997726013,
+    4.765848377901916,
+    0.19049105028132882,
+    0.18411238240279024,
+    0.19199987379273453,
+    0.5301581353728776,
+    19.678426065747196,
+    1.6963545141740966,
+    1.93732706285634,
+    0.5179895539581418,
+    0.19310726758577168,
+    0.1889888322942208,
+    16.456807924602845,
+    1.9044581315126028,
+    0.5145793954035423,
+    2.1308455145915794,
+    2.04565734734389,
+    0.4418430265601165,
+    0.536912486979374,
+    0.5410077235823326,
+    1.9676070603517413,
+    26.309809512561117,
+    0.5036190380055514,
+    0.1574624286094567,
+    0.17348071731928816,
+    1.8122580207466406,
+    26.09900950425952,
+    1.9579937522515451,
+    0.5013512713599859,
+    4.178069169061824,
+    0.20699533066327058,
+    7.208564990682939,
+    6.024877787803849,
+    37.28339473939749,
+    7.280535644542155,
+    19.138698228454263,
+    47.99853618197135,
+    18.786467108707292,
+    0.41945501692685594,
+    1.1385413395327413,
+    0.2069024934434022,
+    0.17474747386443332,
+    0.537246836562643,
+    0.49275119337041984,
+    1.2815292392082258,
+    0.4576698211174339,
+    0.17195287372125043,
+    3.269811424081721,
+    1.6422891880026735,
+    44.233555309848704,
+    18.335551020935277,
+    5.807782904753177,
+    0.47060132414260664,
+    0.47227445438039595,
+    5.014403069058869,
+    0.19160027924320705,
+    0.14695251041957585,
+    0.1582404685589555,
+    0.1919992933993379,
+    0.17624680177176053,
+    20.897801748662967,
+    2.827705741815883,
+    5.1984685554186925,
+    4.8961819738809735,
+    34.882815331705146,
+    6.6031361485000115,
+    0.5046658522574967,
+    1.343093202811518,
+    0.5398127337897408,
+    0.4189019931856432,
+    0.4776797926710314,
+    0.16874514421225842,
+    1.693044835501811,
+    4.154357789422841,
+    0.4136793537213955,
+    1.952805038444635,
+    7.513045011083763,
+    1.7987531376553374,
+    0.14634295302466424,
+    0.5161480315552167,
+    2.2461694398438143,
+    1.8863024982366532,
+    0.5101513190001464,
+    0.5147233892448314,
+    7.8312211893083035,
+    0.493110217765382,
+    1.5527860009157597,
+    1.8731187795999102,
+    0.16730854997212913,
+    1.5978169199621792,
+    31.922560740220227,
+    1.7127814094581848,
+    0.4966462544923069,
+    1.9817528367689519,
+    4.149612795731487,
+    0.17324710875198307,
+    0.17549857595020132,
+    0.47438201020583437,
+    3.2217197949531227,
+    1.8593849973706966,
+    0.4579947599349218,
+    15.8864743735512,
+    5.0297710301994405,
+    0.19536981301920905,
+    0.5105301636975645,
+    0.5091877052813306,
+    0.49888152822313375,
+    0.5168864086645959,
+    0.5399436829351445,
+    0.13573735820409144,
+    4.54941334356729,
+    1.640395517761864,
+    0.18825263779488952,
+    17.34194299017533,
+    5.242026774271775,
+    0.47091924922863865,
+    1.5081720986977458,
+    26.55105372481149,
+    0.17412427171600958,
+    7.7717919991908815,
+    19.741729096054122,
+    4.602603798895019,
+    1.9300739762326256,
+    2.500415413271212,
+    0.49190579059331097,
+    7.422786872724359,
+    1.9733218396560663,
+    1.8927696634297244,
+    0.47049325600474623,
+    0.4826530036648499,
+    0.17249844999764405,
+    0.17924741292193894,
+    1.7529997091683072,
+    1.5353383163072656,
+    2.3882636795206906,
+    0.15543166944188974,
+    41.755636638243836,
+    4.17803021808252,
+    2.7336173948947917,
+    -0.6277749565956532,
+    1.8001774338499807,
+    6.707754005525487,
+    5.242285010739314,
+    0.17849981973594548,
+    0.17587411708169257,
+    22.549910504504666,
+    6.7258966293258045,
+    2.126025120675222,
+    1.6883680961209002,
+    0.5164882883731536,
+    0.5503726866868025,
+    3.3194326199301756,
+    31.169648475160397,
+    1.7123254095915326,
+    9.649097137721027,
+    0.5311702881183362,
+    1.4274553501961955,
+    0.47103010981215643,
+    32.311701983408874,
+    1.1877127029512082,
+    1.0032656693342648,
+    0.5267690777601836,
+    1.2542790540086783,
+    1.568092138426254,
+    5.026840392709709,
+    23.8399813196067,
+    14.332130551035496,
+    1.6215117245889066,
+    1.8903992877572922,
+    1.8318517728412964,
+    0.2009816200767615,
+    8.04118433546823,
+    1.876285731496178,
+    1.9365563533491374,
+    1.9172972922790972,
+    6.335199401235826,
+    3.7089799057162045,
+    0.4928465933048128,
+    4.846169906443469,
+    1.1280380865758286,
+    5.922417771068364,
+    0.16632769190518296,
+    0.5189156457507216,
+    8.14017470501592,
+    7.519509869003684,
+    0.17474939634181572,
+    17.444471092022464,
+    0.15681447005420487,
+    0.5314040668437674,
+    1.744354341579968,
+    0.19572898489140847,
+    0.5074725294720505,
+    37.729726135125894,
+    0.1739993081999332,
+    0.17101519831862017,
+    0.17774902386808183,
+    11.193212021836429,
+    0.4910581953355312,
+    0.16724934575925976,
+    0.15335830630445743,
+    2.424626767442521,
+    0.48273716607166,
+    7.439772491356275,
+    5.022489236188599,
+    24.815077407831218,
+    8.678666570934563,
+    31.57168631089842,
+    0.509051357008855,
+    0.5099518893596158,
+    1.6914092147876947,
+    7.288792479880536,
+    5.970017010050768,
+    0.15936589789907069,
+    7.24162193197147,
+    30.959487341612277,
+    13.364630171796065,
+    0.5205425877337965,
+    3.7215762076207297,
+    0.16687484169634464,
+    0.47375249753338744,
+    0.5079682198817893,
+    1.6397374377089609,
+    1.6680252410518768,
+    14.95608217204219,
+    0.4229980433094049,
+    1.575709151550059,
+    2.5728360937587142,
+    1.0487562621427464,
+    0.18478800479590718,
+    6.201378655194742,
+    1.976281863682201,
+    0.49970925484905215,
+    0.16334982189648078,
+    0.49750912227480654,
+    8.072165274243883,
+    4.398721499851968,
+    0.5247619062763282,
+    8.977305765453568,
+    0.20094751927261814,
+    1.2151847901452064,
+    19.874757938564482,
+    1.848901201656161,
+    1.6417614653983894,
+    7.930898897168033,
+    1.726154090857256,
+    0.17399309209635283,
+    0.4987866343896359,
+    28.035203610692882,
+    44.064095873142044,
+    39.45906372382298,
+    16.212342162396656,
+    12.566358932345697,
+    0.19218549989959569,
+    0.5488882347260207,
+    15.389140104171872,
+    5.232095985552465,
+    0.44733339683634876,
+    1.6842497261596343,
+    0.16837233676185928,
+    0.5394186056067874,
+    14.690553311985948,
+    4.719285891432935,
+    0.4568816504719188,
+    20.174049964870285,
+    1.6339952542590137,
+    0.19199554425258097,
+    1.8700261980533306,
+    0.19649350839191257,
+    6.273979475000002,
+    0.4844850526469845,
+    28.722431679664936,
+    35.4367065565272,
+    7.4325029302968115,
+    4.616827692768399,
+    23.871531358477974,
+    0.5675610482998479,
+    0.4156730667828742,
+    7.50873224053324,
+    1.109733057976223,
+    2.0577993157239005,
+    2.00273989761982,
+    3.3426104766761107,
+    31.815477967465135,
+    0.5551956998692377,
+    1.421820212482648,
+    11.173318860715177,
+    7.169486647233782,
+    0.5052469539314446,
+    0.16874820512435112,
+    0.1747495176510892,
+    28.983328500217947,
+    1.196014117230881,
+    0.5479813348293273,
+    0.14422780510823024,
+    0.48826057619790186,
+    0.7382033441302414,
+    5.495653464700469,
+    38.818993720686876,
+    1.8104629478599592,
+    32.78076537896133,
+    30.30900477984315,
+    0.5331986544267422,
+    1.9695868313771867,
+    2.006908613601714,
+    24.73810818474992,
+    0.4669270418191,
+    38.06826577799363,
+    7.2396920327542205,
+    6.863759637042451,
+    7.096669181650879,
+    27.701315724389694,
+    0.1853436280580685,
+    0.5361298013715634,
+    37.68778394096013,
+    1.463501801442896,
+    0.524724207765668,
+    0.307578934964608,
+    0.17659275052194467,
+    0.17399877553468718,
+    1.4229606093771647,
+    1.9159147974927282,
+    13.144806943462664,
+    0.11812470215206952,
+    8.060418566764117,
+    4.550689467917503,
+    0.16274917460809632,
+    6.607830937099645,
+    7.020664472551024,
+    0.17560669010741273,
+    38.63530674404584,
+    1.9584686203087536,
+    4.925420462440998,
+    33.36966608050453,
+    0.5307249469317329,
+    0.16237423377396953,
+    1.8777654331700517,
+    0.40645200672788206,
+    1.3658376112194597,
+    0.5283503846806265,
+    0.1882462158206122,
+    10.530429981691169,
+    9.295475354262487,
+    10.024459139874647,
+    0.4945808519454483,
+    26.31230770119717,
+    5.59533967496394,
+    4.139197412111955,
+    31.673756751120198,
+    1.9451212741060462,
+    16.56008024527546,
+    14.931650212311382,
+    8.10250007515506,
+    0.1712173643196131,
+    7.03954823409789,
+    2.2758172868692848,
+    1.3998556385381666,
+    22.007055344299733,
+    0.5291519126834966,
+    0.19196607535751975,
+    1.8057588848724329,
+    0.48900215306745237,
+    7.338774319862543,
+    5.785314261117735,
+    2.771334131509299,
+    19.34565241996177,
+    0.4929498898031695,
+    1.9564529584845203,
+    0.5092239018553666,
+    0.4043065091593257,
+    0.18399642733235805,
+    0.4212185772539946,
+    0.1897498573094493,
+    40.98529675256936,
+    23.49894766400636,
+    19.857457110230364,
+    40.83226518665656,
+    0.5350466299319305,
+    3.9280942306773987,
+    0.3641196638977356,
+    0.1874941582945325,
+    7.54583929249295,
+    32.20294991482292,
+    1.7066890968603814,
+    12.415139051746005,
+    1.1599426384817388,
+    38.25216773077608,
+    1.8538189743789346,
+    0.46200456328228084,
+    4.410692716819756,
+    0.46284552797579304,
+    0.26938250397833674,
+    1.7817604335661426,
+    1.536269299285478,
+    7.468976425577814,
+    0.499101109759524,
+    0.18531578149112138,
+    1.9187494285867512,
+    0.16274512213847275,
+    0.42555759566873397,
+    1.719200700303799,
+    1.7084235454136447,
+    0.1364526176424414,
+    0.19197695931933173,
+    1.8118505111260792,
+    0.19338591041656947,
+    27.758807468643447,
+    0.5273002947355663,
+    0.1799945913697466,
+    0.1852485307722928,
+    13.463623182937406,
+    5.877738192231656,
+    0.17182352810388324,
+    42.04886837650951,
+    5.0933310934888585,
+    0.18898313693482902,
+    0.515389702469843,
+    25.756410709732837,
+    29.753644458559506,
+    19.022404778901766,
+    14.69432790942779,
+    0.1694964015986235,
+    0.5136055120737896,
+    5.235887995872664,
+    1.4215561468776687,
+    7.115829334977903,
+    0.49246619159360294,
+    1.8062035923687332,
+    41.5883650627729,
+    6.822425183858812,
+    12.676123832112605,
+    42.00254898548383,
+    0.5243543249368384,
+    1.307780200826174,
+    4.311382578488469,
+    1.7701185957148258,
+    31.221702919728614,
+    26.817432203449176,
+    0.1507389309028508,
+    1.523712486144261,
+    29.195827677713794,
+    39.86167763583178,
+    0.5259608256884689,
+    0.1782247843248405,
+    0.5147661597726845,
+    0.18596267469764713,
+    0.1774542713465835,
+    17.256379664984706,
+    6.35717463477169,
+    0.20995848911025097,
+    0.15749674140696585,
+    0.17856541061373732,
+    0.16499934340790703,
+    15.096748950426786,
+    0.1625618645373874,
+    15.512577898128285,
+    0.18224985149095274,
+    5.310180049200393,
+    0.4664305283056108,
+    34.20418836608131,
+    0.9213152548164942,
+    1.8461741295937173,
+    32.79662542265143,
+    7.977420344579185,
+    1.6312378645462822,
+    6.326774813295759,
+    1.6669186561697373,
+    1.5501072839745114,
+    0.5165291144158074,
+    0.46754395837759083,
+    13.13674652503577,
+    1.8159928251635669,
+    0.5247838320851602,
+    5.971540141212095,
+    0.4828295783305118,
+    0.1717488050181276,
+    0.19612417724126371,
+    17.08896525959237,
+    0.4942085956042873,
+    8.654781878991736
+  ]
+}
