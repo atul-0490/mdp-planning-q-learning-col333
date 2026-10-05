@@ -1,5 +1,16 @@
 # COL333 A2 — Session Handover
 
+## Update 2026-10-05 (Atul, branch `atul`) — checker session, stopped mid-way
+
+Nothing committed; `part_a/agent.py` and `part_b/agent.py` untouched. Full details in `llm.md` Progress Log (2026-10-05).
+
+- Run checker in WSL: `~/ai_a2/bin/python -u checker/benchmark.py evaluate --part a|b --project-dir .` (needs SIGALRM; use `-u` + `nohup` or output is lost).
+- Checker scores **forward** discounted return; `run.py` scores **reverse** (last reward weight 1). Target = run.py, checker must also improve.
+- Baseline logs: `dev/tmp/base/eval_b.log` (complete), `dev/tmp/base/eval_a.log` (suites 1–2 complete, suite 3 stopped at case 410). Baseline agent copies: `dev/tmp/base/agent_{a,b}.py`.
+- Candidates: `dev/tmp/cand/agent_a.py` (run.py-exact D/F planner + cap hazard, +172 on suite_001[:200], public tests ≥ baseline); `dev/tmp/cand/agent_b.py` (env toggles `A2_B_K`, `A2_B_RNG`, `A2_B_HEUR`; k=20 gate ≈ +1310 on suite_001[:300] of B). B gate not yet checked at T=60 with run.py metric.
+- New dev tools: `dev/analyze_checker.py` (group/compare logs), `dev/ab_public_a.py`, `dev/deep_a.py` (many-run re-score), `dev/trace_a.py`; `dev/run_b.py` accepts `A2_AGENT=<path>`.
+- Remove the `A2_*` env-var toggles before copying a candidate into `agent.py`.
+
 **Date:** 2026-09-30
 **Repo:** `/home/parth/Desktop/PARTH-RATHI/CS5/SEM 5/COL333/COL333-A2`
 **Branch:** `parth` (exists, checked out, **no commits of agent work yet** — HEAD is still `add065c INITIAL COMMIT`)

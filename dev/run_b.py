@@ -13,7 +13,13 @@ os.chdir(BASE)
 
 import numpy as np  # noqa: E402
 from env import HighwayEnv  # noqa: E402
-import agent as agent_mod  # noqa: E402
+if os.environ.get("A2_AGENT"):
+    import importlib.util
+    _spec = importlib.util.spec_from_file_location("agent", os.environ["A2_AGENT"])
+    agent_mod = importlib.util.module_from_spec(_spec)
+    _spec.loader.exec_module(agent_mod)
+else:
+    import agent as agent_mod  # noqa: E402
 
 
 def evaluate(ag, num_runs=30, df=0.99, paired_seed=None):
